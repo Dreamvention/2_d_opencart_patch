@@ -9,6 +9,19 @@ To reduce the compatibility issues between OpenCart version, this extension prov
 
 ## admin/model/extension/d_opencart_patch
 
+### /cache
+Cache helpers for the extension system. Added in 3.1.0.
+```php
+$this->load->model('extension/d_opencart_patch/cache');
+$this->model_extension_d_opencart_patch_cache->clearCache();
+```
+
+
+**- clearCache()**
+
+_deletes the compiled template cache files (`cache.*` in the OpenCart cache directory). Useful after updating an extension whose templates changed, so the next request recompiles them._
+
+
 ### /event
 Basic event methods, that are missing in 2.2.0.0 and bellow. This Model will not implement support for Events on older version. For this please install **d_event_manager**
 ```php
